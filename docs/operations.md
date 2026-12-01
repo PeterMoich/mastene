@@ -1,5 +1,10 @@
 # Operations
 
+> **Status (December 2026): switched off.** The Azure resources were deleted to stop costs; the app runs
+> locally with docker compose (SQL Server and Azurite in containers). Everything below still works: to
+> bring it back, follow [First-time setup](#first-time-setup) and set `AZURE_SITE_NAME` again. Until
+> then the deploy workflow skips itself, because that variable is empty.
+
 How Tenant Manager runs in Azure, how a release goes out, and what to do when something is wrong.
 Nothing here needs clicking around the Azure portal: the infrastructure is in `infra/` (Bicep) and the
 releases are in `.github/workflows/`.

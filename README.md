@@ -6,8 +6,9 @@ inspections, and WhatsApp messaging with consent. Built end to end as a portfoli
 10 with clean architecture, Angular 22 with Material 3, SQL Server, Docker, and Azure with infrastructure
 as code. All data in it is synthetic.
 
-**Live demo:** <https://mastene-prod-app-k2vyuebeop4xc.azurewebsites.net>. The sign-in page lists demo
-accounts; pick one to sign in as the landlord or a tenant.
+**Try it:** `docker compose up --build` runs the whole app on your machine with its demo data
+(see [Run it](#run-it)); the sign-in page lists demo accounts to click. The Azure deployment is switched
+off for now, but everything needed to bring it back is in this repo ([docs/operations.md](docs/operations.md)).
 
 ![The landlord dashboard](docs/screenshots/landlord-dashboard.png)
 
